@@ -12,7 +12,7 @@ _Casio LTP-E315D-9AVDF có mặt số ấn tượng với tông hồng đẹp m�
   
 Đồng hồ Casio không chỉ là biểu tượng cho chất lượng mà còn lại đại diện cho sự sáng tạo, đẳng cấp, bắt kịp xu hướng giới trẻ thời đại. Sản phẩm đồng hồ Casio LTP-E315D-9AVDF ra đời như để khẳng định lại niềm tin của người tiêu dùng dành cho Casio.  
   
-[![](http://farm1.staticflickr.com/957/41395676605_5f6cc3dbfa_o.gif)](https://www.youtube.com/channel/UCxKzc1W5ELFScwQHXoV5Y7w)   Hướng dẫn mua   **_[Dong ho](https://www.youtube.com/channel/UCxKzc1W5ELFScwQHXoV5Y7w)_**   ●●●100% chính hãng  
+[![](http://farm1.staticflickr.com/957/41395676605_5f6cc3dbfa_o.gif)](https://www.youtube.com/kenhdonghohaitrieu)   Hướng dẫn mua   **_[Dong ho](https://www.youtube.com/kenhdonghohaitrieu)_**   ●●●100% chính hãng  
   
 Đồng hồ nữ Casio LTP-E315D-9AVDF có thiết kế dây đeo và thân đồng hồ được làm từ thép không gỉ màu trắng bạc sáng bóng sang trọng, tinh tế, cổ điển lại cực kỳ dễ phối với những bộ trang phục công sở hay những bộ đồ thanh lịch đi dự tiệc, đi hẹn hò lãng mạn.  
   
